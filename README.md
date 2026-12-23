@@ -433,7 +433,7 @@ Test modules: `test_chat_and_followups.py` · `test_demo_validation.py` · `test
 <div align="center">
 
 **Manthan Jain**
-*AI Engineer · Builder `#1433` · Scaler × Wispr "India Runs on Voice" 2026*
+*AI Engineer · Scaler × Wispr "India Runs on Voice" 2026*
 
 Built with ❤️ for India's small businesses — because every shopkeeper deserves tools that speak their language.
 

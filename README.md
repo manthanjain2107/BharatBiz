@@ -433,7 +433,7 @@ Test modules: `test_chat_and_followups.py` · `test_demo_validation.py` · `test
 <div align="center">
 
 **Manthan Jain**
-*Prompt Whisperer · Builder `#1433` · Scaler × Wispr "India Runs on Voice" 2026*
+*Scaler × Wispr "India Runs on Voice" 2026*
 
 Built with ❤️, caffeine, and **Wispr Flow** — because small businesses in India deserve tools that speak their language.
 

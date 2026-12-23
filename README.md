@@ -10,7 +10,7 @@
 
 [![Scaler x Wispr Hackathon](https://img.shields.io/badge/Scaler_%C3%97_Wispr-India_Runs_on_Voice_2026-FF6B35?style=for-the-badge)](https://hackos.scaler.com/wispr/)
 [![Track](https://img.shields.io/badge/Track_04-Small_Business-0D9488?style=for-the-badge)](https://hackos.scaler.com/wispr/#theme)
-[![Builder](https://img.shields.io/badge/Builder-%231433_%C2%B7_Manthan_Jain-1E293B?style=for-the-badge)](#about-the-builder)
+[![Builder](https://img.shields.io/badge/Builder-%231433_%C2%B7_Manthan_Jain-1E293B?style=for-the-badge)](#-about-the-builder)
 
 ![React 19](https://img.shields.io/badge/React-19.3-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vite 8](https://img.shields.io/badge/Vite-8.4-646CFF?style=flat-square&logo=vite&logoColor=white)
@@ -34,15 +34,15 @@
 
 > **"India has a billion voices. Build for them."**
 
-**BharatBiz AI** was built for the **Scaler × Wispr "India Runs on Voice" Nationwide Hackathon (5 Nov – 13 Dec 2026)** — a voice-first AI hackathon challenging builders to create tools where **voice is the primary interface**, crafted hands-free with **Wispr Flow**.
+**BharatBiz AI** was built for the **Scaler × Wispr "India Runs on Voice" Nationwide Hackathon (5 Nov – 13 Dec 2026)** — a voice-first AI hackathon challenging developers to create practical tools where **voice is the primary interface** for real Indian users.
 
 | Hackathon Detail | Info |
 | :--- | :--- |
 | **Event** | Scaler × Wispr — *India Runs on Voice* Hackathon 2026 |
 | **Theme Track** | **04 · Small Business** — *Voice bookkeeping & digital tools for India's kirana stores* |
 | **Format** | 3-Round Hackathon (Round 1: Warm-up → Round 2: The Build → Round 3: On-Campus Finale) |
-| **Builder** | **Manthan Jain** · Prompt Whisperer · **Admit Pass `#1433`** |
-| **Workflow** | Built voice-first, hands-free with **Wispr Flow** |
+| **Builder** | **Manthan Jain** · **Builder `#1433`** |
+| **Tech Stack** | React 19, FastAPI, SQLAlchemy, Faster-Whisper, Gemini / Ollama, Edge TTS |
 
 ---
 
@@ -433,9 +433,9 @@ Test modules: `test_chat_and_followups.py` · `test_demo_validation.py` · `test
 <div align="center">
 
 **Manthan Jain**
-*Scaler × Wispr "India Runs on Voice" 2026*
+*AI Engineer · Builder `#1433` · Scaler × Wispr "India Runs on Voice" 2026*
 
-Built with ❤️, caffeine, and **Wispr Flow** — because small businesses in India deserve tools that speak their language.
+Built with ❤️ for India's small businesses — because every shopkeeper deserves tools that speak their language.
 
 ⭐ **If you found BharatBiz AI interesting, please give this repository a star!**
 
